@@ -1,7 +1,7 @@
 # Amin Titi
 
 **Fullstack & Agentic AI Developer · Stockholm, Sweden**
-I build and run AI-enabled software. Fullstack developer with 6+ years building enterprise developer tools, including Azure DevOps extensions built as a consultant embedded at Microsoft. I ship features end-to-end in React and TypeScript, and I build the agentic AI workflows my team uses every day to plan, write, review and test code.
+I build and run AI-enabled software. Fullstack developer with 5+ years building enterprise developer tools, including Azure DevOps extensions built as a consultant embedded at Microsoft. I ship features end-to-end in React and TypeScript, and I build the agentic AI workflows my team uses every day to plan, write, review and test code.
 [Titiamin@icloud.com](mailto:Titiamin@icloud.com) · [070-242 83 12](tel:0702428312) · [LinkedIn](https://www.linkedin.com/in/aminititi1987) · [Download CV (PDF)](https://titiamin.vercel.app/Amin-Titi-CV.pdf)
 
 ## Products I build
