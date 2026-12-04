@@ -64,10 +64,12 @@ Built new products at a venture studio in React and TypeScript.
 
 ## Skills
 
-- **Frontend:** React, TypeScript, JavaScript, Next.js
-- **Backend & APIs:** Node.js, REST APIs
+- **Frontend:** React, TypeScript, JavaScript, Next.js, Fluent UI, HTML/CSS
+- **Backend & APIs:** Node.js, REST APIs, Supabase (Postgres)
 - **AI:** Agentic workflows, Claude Code, MCP, Context engineering
-- **Cloud & DevOps:** Azure, Azure DevOps, CI/CD, SQL Server (on-prem setup), Application Insights (KQL)
+- **Cloud & DevOps:** Azure, Azure DevOps, CI/CD (Azure Pipelines YAML), Docker, Railway, SQL Server (on-prem setup), Application Insights (KQL)
+- **Tools:** Git/GitHub, pnpm monorepos, Playwright (testing + automation)
+- **Platform:** Azure DevOps extensions (cloud + on-prem Server, VSIX packaging, Marketplace publishing)
 
 ## Education
 
