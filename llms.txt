@@ -1,0 +1,82 @@
+# Amin Titi
+
+**Fullstack & Agentic AI Developer · Stockholm, Sweden**
+I build and run AI-enabled software. Fullstack developer with 6+ years building enterprise developer tools, including Azure DevOps extensions built as a consultant embedded at Microsoft. I ship features end-to-end in React and TypeScript, and I build the agentic AI workflows my team uses every day to plan, write, review and test code.
+[Titiamin@icloud.com](mailto:Titiamin@icloud.com) · [070-242 83 12](tel:0702428312) · [LinkedIn](https://www.linkedin.com/in/aminititi1987) · [Download CV (PDF)](https://titiamin.vercel.app/Amin-Titi-CV.pdf)
+
+## Products I build
+
+Azure DevOps extensions I build at Nooga, and Duka, a side project I run for Swedish restaurants.
+
+### Nooga Scale — Agile planning at scale made easy
+
+Nooga Scale adds digital tools to help estimate, plan and visualize work across multiple teams and projects. It brings SAFe concepts such as release trains, program increments and objectives into Azure DevOps.
+
+- Shipped features end-to-end: program board, objectives, roadmaps and dependency visualization.
+- Built a shared API-versioning layer so one codebase runs on Azure DevOps Server 2020, 2022 and cloud.
+
+[Product page](https://www.nooga.net/scale) · [Marketplace](https://marketplace.visualstudio.com/items?itemName=nooga.nooga-scale)
+
+### Nooga Risk — Risk management for the modern development world
+
+Nooga Risk integrates risk management into existing development workflows, with AI-assisted risk identification, compliance-ready workflows for frameworks like DORA, NIS2 and ISO 27001, and full audit trails.
+
+- Shipped features end-to-end in NoogaRiskHub, including ROAM boards for risk management.
+- Built backend services and REST APIs in Node.js.
+
+[Product page](https://www.nooga.net/risk)
+
+### Duka (side project) — The guest scans. The kitchen delivers.
+
+Duka replaces the paper menu with a QR menu that takes the order, sends it straight to the kitchen and lets the guest pay by phone with Swish or card. No app, no new hardware.
+- Built and run end-to-end: guest menu, live order queue, table overview, menu editor and sales statistics.
+[Product page](https://dukatable.com)
+
+## Experience
+
+### Fullstack Developer — Nooga Solutions (Jan 2025 – present)
+
+Agentic development, Azure DevOps products and enterprise on-prem delivery. Claude Code, MCP, Node.js, React, Azure DevOps Server.
+
+- Built the team's agentic development harness on Claude Code: custom skills, MCP tools and guardrails so AI agents work safely in production code.
+- Put agents into delivery for implementation, code review, debugging and test generation, making AI-assisted triage part of the team's daily workflow.
+- Shipped features end-to-end in Scale (agile planning) and NoogaRiskHub (risk management with ROAM boards).
+- Built backend services and REST APIs in Node.js.
+- Led the migration of the entire user base from a legacy extension to its replacement, carrying over settings and data with no loss of service.
+- Built a shared API-versioning layer so one codebase runs on Azure DevOps Server 2020, 2022 and cloud.
+- Led on-prem deployments for enterprise customers: Azure VMs, Azure DevOps Server, SQL Server and IIS.
+
+### Frontend Developer — Solidify, consultant embedded at Microsoft (Oct 2021 – Dec 2024)
+
+React, TypeScript, Azure DevOps, CI/CD.
+
+- Owned development and maintenance of 10+ Microsoft Azure DevOps extensions, including heavily used ones such as Estimate, Team Calendar and Cascading Picklists.
+- Handled the full lifecycle: new features, bug fixes and direct contact with customers to resolve issues and gather requirements.
+- Built and maintained extensions in the @Scale toolset, used by enterprise organizations including BP.
+- Ran CI/CD pipelines as pipeline admin, keeping builds and releases reliable across projects.
+
+### Frontend Developer — Redmind (Mar 2020 – Oct 2021)
+
+Built new products at a venture studio in React and TypeScript.
+
+- Built Neamas, an app for on-demand video calls with experts across different fields.
+- Built the web platform for Green Adviser, a decision-support service for Swedish farms and agricultural companies.
+
+## Skills
+
+- **Frontend:** React, TypeScript, JavaScript, Next.js
+- **Backend & APIs:** Node.js, REST APIs
+- **AI:** Agentic workflows, Claude Code, MCP, Context engineering
+- **Cloud & DevOps:** Azure, Azure DevOps, CI/CD, SQL Server (on-prem setup), Application Insights (KQL)
+
+## Education
+
+- Frontend Developer — Nackademin (2019 – 2021)
+- High School Diploma — NTI Gymnasiet (2003 – 2006)
+
+## Languages
+
+Swedish, English, French
+
+Building developer tools or bringing AI agents into delivery? [Titiamin@icloud.com](mailto:Titiamin@icloud.com) · 070-242 83 12
+© 2026 Amin Titi · Stockholm, Sweden
